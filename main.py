@@ -13,8 +13,8 @@ import os
 import sys
 
 LABEL = (
-    "WARNING: This unit will insist it is fine while visibly on fire. "
-    "Do not wait for the smoke alarm."
+    "WARNING: This unit will insist it is fine while visibly on fire, "
+    "then charge you for the extinguisher."
 )
 
 MAX_WORDS = 25
